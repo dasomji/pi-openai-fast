@@ -19,3 +19,9 @@ Install with `npm run hooks:install` (`scripts/install-hooks.mjs#marker`). `scri
 Load the checkout in a disposable Pi profile with its own outside-checkout PI_CODING_AGENT_DIR. Exercise /fast on, /fast off, /fast status, reload persistence and footer status (`extensions/openai-fast.ts#openaiFastExtension`). The local fake-provider assertions do not prove live service-tier acceptance, latency or cost.
 
 Limitation: a live Pi host/network journey is manual and is not claimed by this tooling/docs adoption. Web/device journeys, database migration, app-login seeding and web-service boot are inapplicable to this in-process extension. No no-op journey command was added.
+
+## Contract applicability: S1 and D2
+
+Daniel's decisions 10+11, "Nutzer-Sache, n.a.", apply to this package. Runtime logins, keys, configuration and generated output belong to the user; S1 and D2 are not applicable to that user-owned state (`extensions/openai-fast.ts#openaiFastExtension`). Isolate manual development runs from real user state.
+
+No Daniel-owned developer/CI secrets are required by the checked-in tooling. Publishing uses npm OIDC trusted publishing (`.github/workflows/publish.yml#publish`, `.github/workflows/publish.yml#permissions`), without a stored npm token. There is therefore no S1 Phase linkage requirement for this migration. This does not claim that users' credentials or existing output were inspected or migrated.
