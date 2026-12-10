@@ -4,3 +4,8 @@ node_modules/
 .DS_Store
 .pi/git/
 .pi/npm/
+
+# Local verification output
+.kitchen/
+*.tgz
+__pycache__/
