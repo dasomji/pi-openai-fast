@@ -28,6 +28,7 @@
 - Link: https://github.com/dasomji/pi-openai-fast/pull/1
 
 ## 2026-12-14 · Merge #3 (weekly dependency update) under R1
+
 - Case: weekly dependency PR #3 changes only version entries in `package.json` and the matching `package-lock.json` entries: devDependencies only: eslint 10.16.0 → 10.17.0, prettier 3.10.2 → 3.10.3, typescript ^5.9.3 (patch/minor). No runtime effect. Cross-family consequence check (Claude Opus): agree.
 - Proposal: audit run 2026-12-14; merge once CI is green on the exact head carrying this entry.
 - Decision: rule R1 (dependency PRs, level 3) in the installed register, kitchen release 9d0f05a2ae.
