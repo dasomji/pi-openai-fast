@@ -35,3 +35,12 @@
 - Scope: this PR only; squash merge after green CI on the head; an exact revert is covered on failure.
 - Rule: R1.
 - Link: https://github.com/dasomji/pi-openai-fast/pull/3
+
+## 2026-12-21 · Merge #4 (weekly dependency update) under R1
+
+- Case: weekly dependency PR #4 changes only the dev dependency `@typescript-eslint/parser` 8.75.0 → 8.76.0 in `package.json` and `package-lock.json`. No runtime effect. Undone by an exact revert; nothing deploys on merge.
+- Proposal: audit run 2026-12-21; cross-family consequence check (Claude Opus): agree, covered.
+- Decision: rule R1 (dependency PRs, level 3) in the installed register, kitchen release 9d0f05a2ae.
+- Scope: this PR only; squash merge after green CI on the exact head carrying this entry; an exact revert is covered on failure.
+- Rule: R1.
+- Link: https://github.com/dasomji/pi-openai-fast/pull/4
