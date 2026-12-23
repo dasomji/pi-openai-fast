@@ -50,7 +50,7 @@ The enforcing allowlist is `extensions/openai-fast.ts#SUPPORTED_MODEL_KEYS`.
 - `openai-codex/gpt-5.4`
 - `openai-codex/gpt-5.4-mini`
 
-The list is deliberately explicit so newly added OpenAI models do not start using the higher-usage Fast tier by surprise. Edit `SUPPORTED_MODEL_KEYS` in `extensions/openai-fast.ts` when OpenAI adds another Fast-capable model.
+For why eligibility stays explicit, see the [activation decision](docs/adr/0001-explicit-fast-activation.md#0001--explicit-activation-and-model-gating). Edit `SUPPORTED_MODEL_KEYS` in `extensions/openai-fast.ts` when OpenAI adds another Fast-capable model.
 
 ## Behavior
 
